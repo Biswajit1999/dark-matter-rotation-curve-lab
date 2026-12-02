@@ -1,0 +1,58 @@
+{
+  "galaxy": "NGC 3198",
+  "source": "data/reference.json",
+  "source_sha256": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c",
+  "outer_radius_min_kpc": 6.28,
+  "units": "squared velocity (km/s)^2",
+  "rows": [
+    {
+      "disk_ml": 0.25,
+      "bulge_ml": 0.7,
+      "n_outer": 24,
+      "positive_outer": 24,
+      "above_3sigma_outer": 24,
+      "outermost": {
+        "r": 44.08,
+        "deficit": 18962.770174999998,
+        "sigma": 894
+      }
+    },
+    {
+      "disk_ml": 0.5,
+      "bulge_ml": 0.7,
+      "n_outer": 24,
+      "positive_outer": 24,
+      "above_3sigma_outer": 24,
+      "outermost": {
+        "r": 44.08,
+        "deficit": 18013.20595,
+        "sigma": 894
+      }
+    },
+    {
+      "disk_ml": 0.75,
+      "bulge_ml": 0.7,
+      "n_outer": 24,
+      "positive_outer": 24,
+      "above_3sigma_outer": 24,
+      "outermost": {
+        "r": 44.08,
+        "deficit": 17063.641725,
+        "sigma": 894
+      }
+    },
+    {
+      "disk_ml": 1,
+      "bulge_ml": 0.7,
+      "n_outer": 24,
+      "positive_outer": 23,
+      "above_3sigma_outer": 21,
+      "outermost": {
+        "r": 44.08,
+        "deficit": 16114.0775,
+        "sigma": 894
+      }
+    }
+  ],
+  "scope": "Fixed distance and inclination; first-order random velocity errors only, no baryon model errors or covariance. Descriptive mass discrepancy, not detection of a particle or formal significance."
+}
