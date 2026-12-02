@@ -342,3 +342,7 @@ Use [CITATION.cff](CITATION.cff) for the software citation and cite the original
 ## Licence
 
 MIT for repository code unless a file states otherwise. Observatory images and external datasets retain their original credits/licences; the interface links their sources directly.
+
+### NGC 3198 outer-disc sensitivity audit
+
+The [outer rotation-curve audit](research/outer-mass-discrepancy.json) tests four disc mass-to-light ratios (0.25–1.0) on the retained SPARC measurements at radii at least twice the disc scale length (6.28 kpc). The signed baryonic velocity-squared convention is retained. At M/L=1, 23 of 24 outer measurements still have positive observed-minus-baryonic squared velocity; 21 exceed three times the propagated random velocity error alone. Distance, inclination and baryonic systematics are not propagated, so these counts are not formal detection significances. Run `node scripts/audit_outer_mass_discrepancy.js`.
